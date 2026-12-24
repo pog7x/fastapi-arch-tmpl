@@ -2,14 +2,14 @@
 
 [[package]]
 name = "aio-pika"
-version = "10.2.6"
+version = "10.2.7"
 description = "Wrapper around the aiormq for asyncio and humans"
 optional = false
 python-versions = "<4,>=3.11"
 groups = ["main"]
 files = [
-    {file = "aio_pika-10.2.6-py3-none-any.whl", hash = "sha256:195ff60e9c5ae69b2141db06d9958fb61d59029a7001d377160fe4f222a8d6a1"},
-    {file = "aio_pika-10.2.6.tar.gz", hash = "sha256:eed58d0cb75e2e5c0915086fa8cad6e1f7402d9d57f6b018f903dab6bc1d4d86"},
+    {file = "aio_pika-10.2.7-py3-none-any.whl", hash = "sha256:027bb75e9be4938f06e318cca4dee6868b34039f49250de245585364b23d42c3"},
+    {file = "aio_pika-10.2.7.tar.gz", hash = "sha256:440ddd5081d62f1d4c8ad737226a158dc2794fdb2de712dd261cf07e2cc7f66c"},
 ]
 
 [package.dependencies]
@@ -2580,4 +2580,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.13"
-content-hash = "54fcde7bc2c5bde8e836d882c6c683988e71e89ef8ac466599080d18ee2bfcd1"
+content-hash = "82bc8b68c105d872d6596886bc28ff1ce8fae6c713e21380cd13925ec4d0b0a4"
